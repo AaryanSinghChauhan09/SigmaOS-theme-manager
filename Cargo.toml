@@ -1,0 +1,10 @@
+[package]
+name = "SigmaOS-theme-manager"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "SigmaOS theme-manager component"
+
+[lib]
+name = "theme_manager"
+path = "src/lib.rs"
