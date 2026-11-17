@@ -3,12 +3,12 @@ name = "SigmaOS-theme-manager"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "theme-manager component"
+description = "Theme manager component for SigmaOS"
 upstream = []
 
 [contract]
 provides = ["component"]
-depends_on = []
+depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Scaffold"
