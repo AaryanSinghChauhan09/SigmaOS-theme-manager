@@ -4,6 +4,9 @@
 //! Real implementation: themes, events, validation, deterministic storage.
 //! Replaces the placeholder stub.
 
+/// Theme installation manager: GTK/icon/cursor themes.
+pub mod sigmathemeinstaller;
+
 use std::collections::BTreeMap;
 use std::fmt;
 
