@@ -1,16 +1,9 @@
 [component]
-name = "SigmaOS-theme-manager"
-tier = 2
-stability = "beta"
-language = "rust"
-description = "Theme manager component for SigmaOS"
-upstream = []
-
-[contract]
-provides = ["component"]
-depends_on = ["SigmaOS-system"]
-
-[maturity]
-status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+name = "theme-manager"
+description = "Desktop theme management"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+category = "desktop"
+provides = ["gtk-themes", "icon-themes", "cursor-themes", "color-themes"]
+depends = []
+entrypoint = "sigmaos-theme-manager"

@@ -1,16 +1,29 @@
 # SigmaOS-theme-manager
 
-Theme manager component for SigmaOS
+Desktop theme management for SigmaOS.
 
-- **Category:** Desktop/UI
-- **Engine:** theme_engine
-- **Language:** Rust
+## Features
 
-## Build & Test
+- **Theme Types**: GTK, icon, cursor, and color themes
+- **Theme Management**: Add, remove, list, enable/disable themes
+- **Active Themes**: Set active theme per type
+- **Application Themes**: Per-application theme assignments
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/theme-manager.json`
 
-```sh
-cargo build
-cargo test
+## CLI
+
+```
+sigmaos-theme-manager add <id> <name> <kind> <path>
+sigmaos-theme-manager remove <id>
+sigmaos-theme-manager list
+sigmaos-theme-manager active
+sigmaos-theme-manager set-active <kind> <theme-id>
+sigmaos-theme-manager app-theme <app-id> <theme-id>
+sigmaos-theme-manager path
 ```
 
-Part of the SigmaOS multi-repository component ecosystem.
+## See Also
+
+- [SigmaOS-desktop-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-theme)
+- [SigmaOS-gtk-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-settings)
+- [SigmaOS-icon-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-icon-theme)
