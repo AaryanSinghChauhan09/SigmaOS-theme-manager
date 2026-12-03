@@ -260,3 +260,6 @@ mod tests {
         assert_eq!(loaded.themes.len(), 1);
     }
 }
+
+// Additional engine modules
+pub mod sigmathemeinstaller;
