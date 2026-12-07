@@ -30,7 +30,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     match args[1].as_str() {
         "add" => {
-            if args.len() < 6 { eprintln!("Usage: {} add <id> <name> <kind> <path>", args[0]); process::exit(1); }
+            if args.len() < 6 {
+                eprintln!("Usage: {} add <id> <name> <kind> <path>", args[0]);
+                process::exit(1);
+            }
             let theme = Theme {
                 id: args[2].clone(),
                 name: args[3].clone(),
@@ -45,14 +48,20 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             println!("Theme added");
         }
         "remove" => {
-            if args.len() < 3 { eprintln!("Usage: {} remove <id>", args[0]); process::exit(1); }
+            if args.len() < 3 {
+                eprintln!("Usage: {} remove <id>", args[0]);
+                process::exit(1);
+            }
             mgr.remove_theme(&args[2])?;
             mgr.save()?;
             println!("Theme removed");
         }
         "list" => {
             for t in mgr.themes.values() {
-                println!("{} {} - {:?} - enabled: {}", t.id, t.name, t.kind, t.enabled);
+                println!(
+                    "{} {} - {:?} - enabled: {}",
+                    t.id, t.name, t.kind, t.enabled
+                );
             }
         }
         "active" => {
@@ -61,13 +70,19 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         }
         "set-active" => {
-            if args.len() < 4 { eprintln!("Usage: {} set-active <kind> <theme-id>", args[0]); process::exit(1); }
+            if args.len() < 4 {
+                eprintln!("Usage: {} set-active <kind> <theme-id>", args[0]);
+                process::exit(1);
+            }
             mgr.set_active(parse_kind(&args[2]), &args[3])?;
             mgr.save()?;
             println!("Active theme set");
         }
         "app-theme" => {
-            if args.len() < 4 { eprintln!("Usage: {} app-theme <app-id> <theme-id>", args[0]); process::exit(1); }
+            if args.len() < 4 {
+                eprintln!("Usage: {} app-theme <app-id> <theme-id>", args[0]);
+                process::exit(1);
+            }
             mgr.set_app_theme(args[2].clone(), args[3].clone());
             mgr.save()?;
             println!("App theme set");

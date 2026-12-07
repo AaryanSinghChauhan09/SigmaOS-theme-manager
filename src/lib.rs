@@ -90,13 +90,20 @@ impl ThemeManager {
             }
             let content = fs::read_to_string(&state_path)?;
             if let Ok(p) = serde_json::from_str::<Persist>(&content) {
-                for t in p.themes { themes.insert(t.id.clone(), t); }
+                for t in p.themes {
+                    themes.insert(t.id.clone(), t);
+                }
                 active_themes = p.active_themes;
                 app_themes = p.app_themes;
             }
         }
 
-        Ok(Self { themes, active_themes, app_themes, state_path })
+        Ok(Self {
+            themes,
+            active_themes,
+            app_themes,
+            state_path,
+        })
     }
 
     pub fn save(&self) -> Result<(), ThemeError> {
@@ -106,7 +113,9 @@ impl ThemeManager {
             active_themes: &'a HashMap<ThemeType, String>,
             app_themes: &'a [AppTheme],
         }
-        if let Some(parent) = self.state_path.parent() { fs::create_dir_all(parent)?; }
+        if let Some(parent) = self.state_path.parent() {
+            fs::create_dir_all(parent)?;
+        }
         let p = Persist {
             themes: self.themes.values().collect(),
             active_themes: &self.active_themes,
@@ -129,7 +138,9 @@ impl ThemeManager {
     }
 
     pub fn remove_theme(&mut self, id: &str) -> Result<(), ThemeError> {
-        self.themes.remove(id).ok_or_else(|| ThemeError::ThemeNotFound(id.to_string()))?;
+        self.themes
+            .remove(id)
+            .ok_or_else(|| ThemeError::ThemeNotFound(id.to_string()))?;
         self.active_themes.retain(|_, tid| tid != id);
         self.app_themes.retain(|a| a.theme_id != id);
         Ok(())
@@ -227,9 +238,13 @@ mod tests {
             path: PathBuf::from("/usr/share/themes/Adwaita"),
             enabled: true,
             installed_at: Utc::now(),
-        }).unwrap();
+        })
+        .unwrap();
         mgr.set_active(ThemeType::Gtk, "adwaita").unwrap();
-        assert_eq!(mgr.active_themes.get(&ThemeType::Gtk), Some(&"adwaita".to_string()));
+        assert_eq!(
+            mgr.active_themes.get(&ThemeType::Gtk),
+            Some(&"adwaita".to_string())
+        );
     }
 
     #[test]
@@ -254,7 +269,8 @@ mod tests {
             path: PathBuf::from("/usr/share/themes/Adwaita"),
             enabled: true,
             installed_at: Utc::now(),
-        }).unwrap();
+        })
+        .unwrap();
         mgr.save().unwrap();
         let loaded = ThemeManager::new(path).unwrap();
         assert_eq!(loaded.themes.len(), 1);
