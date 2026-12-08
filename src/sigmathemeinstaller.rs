@@ -429,7 +429,7 @@ mod tests {
 
     #[test]
     fn test_global_instance() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmathemeinstaller();
 
         assert!(get_sigmathemeinstaller().is_some());
@@ -443,7 +443,7 @@ mod tests {
 
     #[test]
     fn test_convenience_add_theme() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmathemeinstaller();
 
         let theme = Theme::new(
@@ -465,7 +465,7 @@ mod tests {
 
     #[test]
     fn test_convenience_install_theme() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmathemeinstaller();
 
         let theme = Theme::new(
