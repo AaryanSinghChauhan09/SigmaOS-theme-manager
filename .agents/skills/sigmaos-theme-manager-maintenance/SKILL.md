@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-manager-maintenance
-description: Maintain SigmaOS-theme-manager (system): Desktop theme management
+description: "Maintain SigmaOS-theme-manager (system): Desktop theme management"
 ---
 
 # SigmaOS-theme-manager Maintenance & Parity Skill
