@@ -3,7 +3,7 @@ name = "sigmaos_theme_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: desktop theme management"
+description = "Desktop theme management"
 
 [lib]
 name = "sigmaos_theme_manager"
