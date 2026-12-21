@@ -24,6 +24,6 @@ sigmaos-theme-manager path
 
 ## See Also
 
-- [SigmaOS-desktop-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-theme)
-- [SigmaOS-gtk-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-settings)
-- [SigmaOS-icon-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-icon-theme)
+- [SigmaOS-desktop-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme)
+- [SigmaOS-gtk-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-settings)
+- [SigmaOS-icon-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes)
