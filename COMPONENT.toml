@@ -7,3 +7,6 @@ category = "desktop"
 provides = ["gtk-themes", "icon-themes", "cursor-themes", "color-themes"]
 depends = []
 entrypoint = "sigmaos-theme-manager"
+
+[maturity]
+status = "implemented"
