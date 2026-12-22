@@ -24,6 +24,6 @@ sigmaos-theme-manager path
 
 ## See Also
 
-- [SigmaOS-desktop-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme)
-- [SigmaOS-gtk-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-settings)
-- [SigmaOS-icon-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes)
+- [SigmaOS-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland) — Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland)
+- [SigmaOS-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-settings) — System settings management for display, network, sound, power, and appearance
+- [SigmaOS-icon-themes](https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes) — SigmaOS-icon-themes CLI — freedesktop icon theme tool
