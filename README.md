@@ -22,6 +22,13 @@ sigmaos-theme-manager app-theme <app-id> <theme-id>
 sigmaos-theme-manager path
 ```
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
 ## See Also
 
 - [SigmaOS-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland) — Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland)
