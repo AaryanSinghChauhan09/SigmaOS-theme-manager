@@ -4,7 +4,7 @@ description = "Desktop theme management"
 version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
-category = "desktop"
+category = "Desktop/UI"
 entrypoint = "sigmaos-theme-manager"
 
 [contract]
