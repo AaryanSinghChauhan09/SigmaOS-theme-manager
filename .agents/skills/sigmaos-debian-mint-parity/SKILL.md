@@ -10,8 +10,8 @@ Apply this skill when aligning `SigmaOS-theme-manager` (`Desktop Environment, Wa
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian Desktop Tasks (`tasksel`), XDG Base Directory compliance, and PipeWire + WirePlumber audio
-- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp ergonomics, `mintdesktop`, `mintwelcome` first-run polish, and cohesive Mint-Y theming
-- **Contract:** `provides`: none · `depends_on`: `SigmaOS-system`
+- **Linux Mint Benchmark:** Linux Mint Cinnamon/XApp (`mintwelcome`), Pop!_OS `COSMIC`/`pop-shell`/`hidpi-daemon`, and Bodhi `Moksha`/low-RAM ergonomics
+- **Contract:** `provides`: `gtk-themes`, `icon-themes`, `cursor-themes`, `color-themes` · `depends_on`: `SigmaOS-system`
 
 ## 2. Packaging, FHS & Identity Rules
 
